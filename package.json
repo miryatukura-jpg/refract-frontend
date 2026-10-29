@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "dev:msw": "NEXT_PUBLIC_API_MOCKING=enabled next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "dev:msw": "node init && NEXT_PUBLIC_API_MOCKING=enabled next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --config vitest.config.mts",
@@ -37,7 +37,7 @@
     ]
   },
   "dependencies": {
-    "@sentry/nextjs": "11.8.0",
+    "@sentry/nextjs": "11.9.0",
     "@stellar/freighter-api": "^6.0.1",
     "@stellar/stellar-sdk": "^17.2.0",
     "@walletconnect/sign-client": "^2.26.0",
