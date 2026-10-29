@@ -13,7 +13,6 @@ next-env.d.ts
 /build
 
 # Env
-.env
 .env*.local
 
 # Debug
@@ -25,5 +24,5 @@ yarn-error.log*
 .DS_Store
 *.pem
 .idea/
-.vscode/*
 !.vscode/extensions.json
+config.bat
